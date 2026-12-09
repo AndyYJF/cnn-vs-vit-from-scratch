@@ -1,0 +1,46 @@
+{
+  "schema": "fldoc.library/1",
+  "id": "scu-dl-plan",
+  "name": "川大 AI 大一 · 深度学习自学总纲与手册",
+  "description": "cnn-vs-vit-from-scratch 总学习计划、29 个学习块 DDL 清单、实验速查表、AI 边界提示词与川大导师名录（100% 无损原文）",
+  "homepage": "https://zh.d2l.ai",
+  "sourceLanguage": "zh-CN",
+  "displayLanguage": "zh-CN",
+  "defaultVersion": "latest",
+  "updatedAt": "2026-12-09T20:10:00+08:00",
+  "generator": "antigravity:fldoc-contract-builder",
+  "versions": [
+    {
+      "id": "latest",
+      "label": "2026-2027 定稿版",
+      "dir": "latest",
+      "sourceUrl": "https://local.flstudy.invalid/scu-dl-plan/",
+      "scope": "https://local.flstudy.invalid/scu-dl-plan/",
+      "crawledAt": "2026-12-09T20:10:00+08:00",
+      "pageCount": 4,
+      "translated": false,
+      "toc": [
+        {
+          "title": "工作台总览与导航",
+          "icon": "Home",
+          "page": "pages/index.md"
+        },
+        {
+          "title": "总学习计划（100% 原文全本）",
+          "icon": "ReadingMode",
+          "page": "pages/master-plan.md"
+        },
+        {
+          "title": "学习块 + DDL 执行清单（原文全本）",
+          "icon": "CheckList",
+          "page": "pages/blocks-checklist.md"
+        },
+        {
+          "title": "前两阶段按天拆分映射与修订手册",
+          "icon": "TimelineProgress",
+          "page": "pages/daily-split-map.md"
+        }
+      ]
+    }
+  ]
+}

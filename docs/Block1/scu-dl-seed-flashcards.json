@@ -1,0 +1,54 @@
+{
+  "format": "mc00flash-backup",
+  "version": 1,
+  "decks": [
+    {
+      "id": "scu-dl-core-seeds",
+      "name": "川大AI深度学习 · 总纲核心自检卡",
+      "description": "来自总学习计划第四部分《怎样记住》与执行清单附录的 4 张动手自检种子卡（点击卡组右侧播放键即可按需抽背复习）",
+      "sortOrder": 0,
+      "createdAtMs": 1796818200000
+    }
+  ],
+  "cards": [
+    {
+      "id": "scu-dl-seed-01",
+      "deckId": "scu-dl-core-seeds",
+      "front": "把一个 C++ 类改写成 Python，构造函数和成员变量分别写在哪？",
+      "back": "1. 构造函数写成 `def __init__(self, ...):`，第一个参数显式写 `self`（对应 C++ 的 `this` 指针）。\n2. 成员变量不需要像 C++ 那样先在类体顶部声明类型，直接在 `__init__` 里通过 `self.xxx = ...` 绑定到实例上；类方法内读写成员变量也必须写 `self.xxx`。\n【翻面后动手】合上原文，把最近写的一个类重写一遍再运行。",
+      "tagsJson": "[\"阶段0\", \"Python类\", \"C++对照\", \"总纲种子卡\"]",
+      "sortOrder": 0,
+      "createdAtMs": 1796818200000
+    },
+    {
+      "id": "scu-dl-seed-02",
+      "deckId": "scu-dl-core-seeds",
+      "front": "每行是一个样本，为什么减去行均值时要保留那一维（`keepdims=True`）？",
+      "back": "1. 设矩阵 `X` 形状为 `[N, D]`，按行求均值 `X.mean(axis=1)` 若不加 `keepdims=True` 会变成一维 `[N]`；当 `N == D`（例如 `3×3` 方阵）时，`X - mean` 不会报错，但 NumPy 右对齐广播会把 `[3]` 当成 `[1, 3]`，变成**按列减**！\n2. 加上 `keepdims=True` 后均值形状为 `[N, 1]`，与 `[N, D]` 广播时才严格按行对齐（同理 Softmax 每行减行最大值防指数溢出也必须加 `keepdims=True`）。\n【翻面后动手】用 `2×3` 矩阵手算，再用 `3×3` 方阵去掉 `keepdims` 运行一次，指出结果哪里错了。",
+      "tagsJson": "[\"阶段1\", \"NumPy广播\", \"维度直觉\", \"总纲种子卡\"]",
+      "sortOrder": 1,
+      "createdAtMs": 1796818200001
+    },
+    {
+      "id": "scu-dl-seed-03",
+      "deckId": "scu-dl-core-seeds",
+      "front": "一个偏置 `b` 被两个样本共用，反传时两份梯度怎样合到一起？",
+      "back": "1. 依据多元链式法则的多路径规则：一个参数经过几条路径影响最终总损失，就把各条路径传回来的导数**相加**。\n2. 批处理 `Z = XW + b` 中，同一个偏置 `b`（形状 `[1, M]` 或 `[M]`）同时加到了 batch 内全部 `N` 个样本上，相当于有 `N` 条并行路径通向损失，因此反传时 `db = dZ.sum(axis=0)`（若损失对 batch 求了平均，`dZ` 内已含 `1/N`）。\n【翻面后动手】在纸上画 2 个样本共用 `b` 的两条路径，再和 NumPy 的 `sum(axis=0)` 求和轴核对。",
+      "tagsJson": "[\"阶段1\", \"反向传播\", \"链式法则\", \"总纲种子卡\"]",
+      "sortOrder": 2,
+      "createdAtMs": 1796818200002
+    },
+    {
+      "id": "scu-dl-seed-04",
+      "deckId": "scu-dl-core-seeds",
+      "front": "验证时已经用 `torch.no_grad()` 关了梯度，为什么带 BatchNorm / Dropout 的模型还要调用 `model.eval()`？",
+      "back": "1. 两者管的是完全不同的机制！`torch.no_grad()` 只管 autograd 引擎**不记录计算图、不分配反向传播激活显存**，不会改变任何网络层的前向计算逻辑。\n2. `model.eval()` 负责把特定层切到评估行为模式：让 `BatchNorm` 停止更新并用训练期积累的全局移动平均均值/方差做归一化（而不是用当前验证 batch 的统计量），并让 `Dropout` 停止随机丢弃神经元。训练恢复前记得调回 `model.train()`。\n【翻面后动手】对照自己的 `engine/trainer.py` 验证循环，逐行指出哪个调用管层行为、哪个调用管梯度记录。",
+      "tagsJson": "[\"阶段2\", \"PyTorch\", \"BatchNorm\", \"总纲种子卡\"]",
+      "sortOrder": 3,
+      "createdAtMs": 1796818200003
+    }
+  ],
+  "reviewStates": [],
+  "sessions": [],
+  "logs": []
+}

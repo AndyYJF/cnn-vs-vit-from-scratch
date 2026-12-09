@@ -1,0 +1,107 @@
+{
+  "schema": "fldoc.symbols/1",
+  "symbols": [
+    {
+      "name": "numpy_mlp.py",
+      "qualifiedName": "models/numpy_mlp.py",
+      "kind": "other",
+      "page": "pages/master-plan.md",
+      "anchor": "repo-and-repro",
+      "summary": "v0.1 纯 NumPy 两层神经网络前向、反向传播与梯度计算实现",
+      "aliases": [
+        "v0.1-numpy-mlp",
+        "numpy_mlp"
+      ]
+    },
+    {
+      "name": "split_seed42.npy",
+      "qualifiedName": "data/split_seed42.npy",
+      "kind": "config",
+      "page": "pages/master-plan.md",
+      "anchor": "data-baselines-metrics",
+      "summary": "CIFAR-10 固定划分索引（45,000 训练 / 5,000 验证，seed=42 全程复用）",
+      "aliases": [
+        "seed42",
+        "cifar_datamodule.py"
+      ]
+    },
+    {
+      "name": "trainer.py",
+      "qualifiedName": "engine/trainer.py",
+      "kind": "other",
+      "page": "pages/master-plan.md",
+      "anchor": "repo-and-repro",
+      "summary": "v0.2 起共用的 PyTorch 训练/验证循环、最佳权重保存、计时与可配置优化器/调度器",
+      "aliases": [
+        "train.py",
+        "small_cnn.py",
+        "v0.2-torch-cnn"
+      ]
+    },
+    {
+      "name": "BasicBlock",
+      "qualifiedName": "models/resnet_cifar.py::BasicBlock",
+      "kind": "class",
+      "page": "pages/master-plan.md",
+      "anchor": "stage-3-spring",
+      "summary": "v0.3 适配 CIFAR-10 32x32 图像的残差块（首层 3x3 stride=1，含 1x1 捷径对齐）",
+      "aliases": [
+        "resnet_cifar.py",
+        "v0.3-resnet18",
+        "ResNet-18"
+      ]
+    },
+    {
+      "name": "MiniViT",
+      "qualifiedName": "models/mini_vit.py::MiniViT",
+      "kind": "class",
+      "page": "pages/master-plan.md",
+      "anchor": "mini-vit-shapes",
+      "summary": "v0.4 从零手写视觉 Transformer（patch=4, dim=128, heads=4, layers=6, mlp=512）及张量形状速查",
+      "aliases": [
+        "mini_vit.py",
+        "v0.4-mini-vit",
+        "MultiHeadSelfAttention"
+      ]
+    },
+    {
+      "name": "CLAUDE.md",
+      "qualifiedName": "CLAUDE.md",
+      "kind": "config",
+      "page": "pages/master-plan.md",
+      "anchor": "prompt-for-ai",
+      "summary": "给对话式 AI 与代码 Agent 的阶段边界说明模板（禁改 models/engine/data）",
+      "aliases": [
+        "AI_BOUNDARY.md",
+        "给 AI 的说明",
+        "inlineSuggest"
+      ]
+    },
+    {
+      "name": "打标签前的检验",
+      "qualifiedName": "Gates::PreTagCheck",
+      "kind": "other",
+      "page": "pages/master-plan.md",
+      "anchor": "pre-tag-gates",
+      "summary": "v0.1 至 v1.0 每个版本打 Git 标签前的闭卷重写与 5 分钟口述双门禁清单",
+      "aliases": [
+        "闭卷重写",
+        "5分钟口述",
+        "v1.0-lab-ready"
+      ]
+    },
+    {
+      "name": "川大AI导师名录",
+      "qualifiedName": "SCU::Advisors",
+      "kind": "other",
+      "page": "pages/master-plan.md",
+      "anchor": "contact-advisors",
+      "summary": "ResNet 基线完成后联系川大人工智能学院导师旁听组会的四大主题方向与 300 字邮件规范",
+      "aliases": [
+        "套磁",
+        "旁听组会",
+        "300字邮件"
+      ]
+    }
+  ]
+}

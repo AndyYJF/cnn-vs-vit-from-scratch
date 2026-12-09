@@ -1,0 +1,31 @@
+{
+  "schema": "fldoc.crawlstate/1",
+  "scope": "https://local.flstudy.invalid/scu-dl-plan/",
+  "pages": {
+    "https://local.flstudy.invalid/scu-dl-plan": {
+      "page": "pages/index.md",
+      "sourceSha256": "b3684f82b1fd374b5c44ef0daaa0220ef600dae1a65d5d1db0043927d7b6bdf5",
+      "fetchedAt": "2026-12-09T20:10:00+08:00",
+      "status": "ok"
+    },
+    "https://local.flstudy.invalid/scu-dl-plan/master-plan": {
+      "page": "pages/master-plan.md",
+      "sourceSha256": "ed5ec9d5ebda311b3987e5762b7ef9c67acef193d844e3bc9fd87f8db3b70701",
+      "fetchedAt": "2026-12-09T20:10:00+08:00",
+      "status": "ok"
+    },
+    "https://local.flstudy.invalid/scu-dl-plan/blocks-checklist": {
+      "page": "pages/blocks-checklist.md",
+      "sourceSha256": "47aba5e673013b54790234986c197339407ad2ecda618ce258050be4e142d38d",
+      "fetchedAt": "2026-12-09T20:10:00+08:00",
+      "status": "ok"
+    },
+    "https://local.flstudy.invalid/scu-dl-plan/daily-split-map": {
+      "page": "pages/daily-split-map.md",
+      "sourceSha256": "3157410c179201e9c5a57288944670c5757ac5d957dcba0a043225eb100e1793",
+      "fetchedAt": "2026-12-09T20:10:00+08:00",
+      "status": "ok"
+    }
+  },
+  "assets": {}
+}
