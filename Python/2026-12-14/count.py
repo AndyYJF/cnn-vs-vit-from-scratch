@@ -8,8 +8,8 @@ def avar(a1):
     print(ava)
 
 def max1(a1):
-    max11 = 0
-    for x in range(len(a1)):
+    max11 = a1[0]
+    for x in range(1,len(a1)-1):
         if a1[x] > max11:
             max11 = a1[x]
     print(max11)

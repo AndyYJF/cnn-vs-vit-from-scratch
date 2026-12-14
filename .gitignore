@@ -1,2 +1,41 @@
+# 本地学习工作台与路线草稿
 /Flstudy/
 /flstudy_routes/
+/Python/.idea/
+/Python/.ipynb_checkpoints/
+
+# Python 字节码、缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# CIFAR-10 原始数据集（保留 data/cifar_datamodule.py 与 data/split_seed42.npy）
+data/raw/
+**/cifar-10-batches-py/
+cifar-10-python.tar.gz
+*.tar
+*.tar.gz
+
+# 模型权重与训练日志/输出目录
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+checkpoints/
+outputs/
+runs/
+logs/
+wandb/
+
+# 编辑器与系统文件（仅放行关闭行内补全的 .vscode/settings.json）
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+.env
