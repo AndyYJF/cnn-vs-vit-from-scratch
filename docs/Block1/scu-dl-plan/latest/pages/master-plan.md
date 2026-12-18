@@ -4,7 +4,7 @@ source_url: https://local.flstudy.invalid/scu-dl-plan/master-plan
 source_lang: zh-CN
 lang: zh-CN
 translated: false
-fetched_at: 2026-12-09T20:10:00+08:00
+fetched_at: 2026-12-16T19:40:00+08:00
 source_sha256: ed5ec9d5ebda311b3987e5762b7ef9c67acef193d844e3bc9fd87f8db3b70701
 tags: [总计划, 原文全本, CIFAR-10, ResNet, Mini-ViT]
 ---

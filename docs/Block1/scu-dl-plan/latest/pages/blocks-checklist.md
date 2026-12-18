@@ -4,7 +4,7 @@ source_url: https://local.flstudy.invalid/scu-dl-plan/blocks-checklist
 source_lang: zh-CN
 lang: zh-CN
 translated: false
-fetched_at: 2026-12-09T20:10:00+08:00
+fetched_at: 2026-12-16T19:40:00+08:00
 source_sha256: 47aba5e673013b54790234986c197339407ad2ecda618ce258050be4e142d38d
 tags: [学习块, DDL, DoD]
 ---

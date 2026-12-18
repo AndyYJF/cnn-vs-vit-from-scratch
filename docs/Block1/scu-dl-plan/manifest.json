@@ -7,7 +7,7 @@
   "sourceLanguage": "zh-CN",
   "displayLanguage": "zh-CN",
   "defaultVersion": "latest",
-  "updatedAt": "2026-12-09T20:10:00+08:00",
+  "updatedAt": "2026-12-16T19:40:00+08:00",
   "generator": "antigravity:fldoc-contract-builder",
   "versions": [
     {
@@ -16,7 +16,7 @@
       "dir": "latest",
       "sourceUrl": "https://local.flstudy.invalid/scu-dl-plan/",
       "scope": "https://local.flstudy.invalid/scu-dl-plan/",
-      "crawledAt": "2026-12-09T20:10:00+08:00",
+      "crawledAt": "2026-12-16T19:40:00+08:00",
       "pageCount": 4,
       "translated": false,
       "toc": [
